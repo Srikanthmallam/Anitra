@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Anitra Dashboard">
+    <title>Dashboard - Anitra</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    
+    <!-- CSS Files -->
+        <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <nav class="sidebar-nav">
+                <div class="nav-icon" title="Menu">
+                    <img src="assets/icons/sidebaricon-1.svg" alt="Menu">
+            </div>
+                <a href="index.html" class="nav-icon active" title="Dashboard">
+                    <img src="assets/icons/sidebaricon-2.svg" alt="Dashboard">
+                </a>
+                <a href="reports.html" class="nav-icon" title="Reports">
+                    <img src="assets/icons/sidebaricon-3.svg" alt="Reports">
+                </a>
+            <div class="nav-icon" title="Settings">
+                    <img src="assets/icons/sidebaricon-4.svg" alt="Settings">
+            </div>
+                <div class="nav-icon nav-icon-bottom" title="Logout">
+                    <img src="assets/icons/power.svg" alt="Logout">
+            </div>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+        <main
+            class="main-content">
+        <!-- Header -->
+        <header>
+            <!-- Left Section: Logo and Brand Name -->
+            <div class="header-left">
+                <div class="header-logo">
+                    <img src="assets/icons/logo1.svg" alt="Anitra Logo">
+                </div>
+                <div class="header-brand-name">anitra</div>
+            </div>
+            
+            <!-- Right Section: Icon and Profile -->
+            <div class="header-right">
+                <div class="header-icon">
+                    <img src="assets/icons/header-icon-1.svg" alt="Header Icon">
+                </div>
+                <img src="assets/images/profile image.jpg" alt="Profile" class="profile-picture">
+            </div>
+        </header>
+
+        <!-- Dashboard Content -->
+            <div
+                class="dashboard-section">
+            <!-- Dashboard Title -->
+            <h1 class="dashboard-title">Dashboard</h1>
+            
+            <!-- Filters Section -->
+            <div class="filters-wrapper">
+                <div class="filter-input-wrapper">
+                    <label class="filter-input-label">State</label>
+                    <select class="filter-input">
+                        <option>Select</option>
+                    </select>
+                </div>
+                <div class="filter-input-wrapper">
+                    <label class="filter-input-label">District</label>
+                    <select class="filter-input">
+                        <option>Select</option>
+                    </select>
+                </div>
+                <div class="filter-input-wrapper">
+                    <label class="filter-input-label">Branch</label>
+                    <select class="filter-input">
+                        <option>Select</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Selected Branch Loans Section -->
+            <section class="branch-loans-section">
+                <div class="section-header">
+                    <h2 class="section-title-medium">Selected Branch Loans</h2>
+                    <div class="section-actions">
+                        <button class="btn-view-map">VIEW MAP</button>
+                        <select class="date-range-input">
+                            <option>Date Range</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="grid grid-4">
+                    <div class="dashboard-card pink">
+                        <div class="card-label">Total Applicants</div>
+                        <div class="card-value">300</div>
+                    </div>
+                    <div class="dashboard-card yellow">
+                        <div class="card-label">Total Reports</div>
+                        <div class="card-value">150</div>
+                    </div>
+                    <div class="dashboard-card blue">
+                        <div class="card-label">Total Animals Vet Certified</div>
+                        <div class="card-value">100</div>
+                    </div>
+                    <div class="dashboard-card green">
+                        <div class="card-label">Total Loan Value</div>
+                        <div class="card-value">2000000/-</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Animal Category Section -->
+            <section class="animal-category-section">
+                <div class="animal-progress-wrapper">
+                        <h2 class="section-title-medium animal-category-title">Animal Category</h2>
+                        <div class="animal-progress-items-container">
+                    <div class="animal-progress-item">
+                                <div class="animal-progress-bar cow">
+                                    <div class="animal-progress-fill cow">
+                                        <span class="animal-label">COW</span>
+                                    </div>
+                        <div class="animal-progress-header">
+                            <span class="animal-count">180</span>
+                        </div>
+                        </div>
+                    </div>
+                    <div class="animal-progress-item">
+                                <div class="animal-progress-bar buffalo">
+                                    <div class="animal-progress-fill buffalo">
+                                        <span class="animal-label">BUFFALO</span>
+                                    </div>
+                        <div class="animal-progress-header">
+                            <span class="animal-count">200</span>
+                        </div>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bottom Section: District Zone & Breed wise Sale -->
+            <section style="margin-top: var(--spacing-2xl);">
+                    <div
+                        class="grid grid-2" style="gap: var(--spacing-xl);">
+                    <!-- Selected District Zone -->
+                        <div class="district-zone-section">
+                        <div class="section-header">
+                            <h2>Selected District Zone</h2>
+                        </div>
+                            <div class="district-zone-cards">
+                                <div class="grid grid-3 district-zone-row-1">
+                            <div class="dashboard-card yellow">
+                                <div class="card-label">No. of Branch's</div>
+                                <div class="card-value">12</div>
+                            </div>
+                            <div class="dashboard-card pink">
+                                <div class="card-label">Total Applicants</div>
+                                <div class="card-value">300</div>
+                            </div>
+                            <div class="dashboard-card yellow">
+                                <div class="card-label">Total Reports</div>
+                                <div class="card-value">150</div>
+                            </div>
+                                </div>
+                                <div class="grid grid-2 district-zone-row-2">
+                            <div class="dashboard-card blue">
+                                <div class="card-label">Total Animals Vet Certified</div>
+                                <div class="card-value">100</div>
+                            </div>
+                            <div class="dashboard-card green">
+                                <div class="card-label">Total Loan Value</div>
+                                <div class="card-value">2000000/-</div>
+                                    </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Breed wise Sale -->
+                        <div class="breed-wise-section">
+                        <div class="section-header">
+                            <h2>Breed wise Sale</h2>
+                        <div class="chart-filters">
+                            <select class="filter-dropdown">
+                                <option>Category</option>
+                            </select>
+                            <select class="filter-dropdown">
+                                <option>Date</option>
+                            </select>
+                                </div>
+                        </div>
+                        <div class="chart-container">
+                                <div
+                                    class="chart-wrapper">
+                                <!-- Donut Chart Placeholder - You can replace this with an actual chart library or SVG -->
+                                <div class="donut-chart" style="background: conic-gradient(
+                                                                            #0D2535 0% 37.5%,
+                                                                            #F4BE37 37.5% 65%,
+                                                                            #5388D8 65% 87%,
+                                                                            #FF9F40 87% 100%
+                                                                        );"></div>
+                            </div>
+                            <div class="chart-legend">
+                                <div class="legend-item">
+                                    <div class="legend-dot yellow"></div>
+                                    <span>Barbari</span>
+                                </div>
+                                <div class="legend-item">
+                                        <div class="legend-dot dark-blue"></div>
+                                    <span>Rathi</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-dot blue"></div>
+                                    <span>Sahiwal</span>
+                                </div>
+                                <div class="legend-item">
+                                        <div class="legend-dot orange"></div>
+                                    <span>Ongole</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Map Modal -->
+        <div id="mapModal" class="map-modal">
+            <div class="map-modal-content">
+                <button class="map-modal-close" id="closeMapModal">&times;</button>
+                <div class="map-zoom-controls">
+                    <button class="zoom-btn zoom-in" id="zoomIn" title="Zoom In">+</button>
+                    <button class="zoom-btn zoom-out" id="zoomOut" title="Zoom Out">−</button>
+                    <button class="zoom-btn zoom-reset" id="zoomReset" title="Reset Zoom">⌂</button>
+                </div>
+                <div class="map-container" id="mapContainer">
+                    <img src="assets/images/india map.png" alt="India Map" class="india-map-image" id="indiaMapImage">
+                </div>
+            </div>
+        </div>
+
+        <!-- JavaScript -->
+        <script>
+            // Get modal elements
+            const mapModal = document.getElementById('mapModal');
+            const viewMapBtn = document.querySelector('.btn-view-map');
+            const closeMapModal = document.getElementById('closeMapModal');
+            const mapContainer = document.getElementById('mapContainer');
+            const indiaMapImage = document.getElementById('indiaMapImage');
+            const zoomInBtn = document.getElementById('zoomIn');
+            const zoomOutBtn = document.getElementById('zoomOut');
+            const zoomResetBtn = document.getElementById('zoomReset');
+
+            // Map zoom and pan variables
+            let currentZoom = 1;
+            let minZoom = 0.5;
+            let maxZoom = 3;
+            let isDragging = false;
+            let startX, startY, translateX = 0, translateY = 0;
+            let lastTouchDistance = 0;
+            let lastTouchCenterX = 0, lastTouchCenterY = 0;
+
+            // Apply transform to map
+            function applyTransform() {
+                if (indiaMapImage) {
+                    indiaMapImage.style.transform = `translate(${translateX}px, ${translateY}px) scale(${currentZoom})`;
+                    indiaMapImage.style.transformOrigin = 'center center';
+                }
+            }
+
+            // Initialize map transform
+            function resetMapTransform() {
+                currentZoom = 1;
+                translateX = 0;
+                translateY = 0;
+                applyTransform();
+                updateCursor();
+            }
+
+            // Zoom function
+            function zoomMap(zoomFactor, centerX = null, centerY = null) {
+                const oldZoom = currentZoom;
+                currentZoom = Math.max(minZoom, Math.min(maxZoom, currentZoom * zoomFactor));
+                
+                // Adjust translate to zoom towards the center point
+                if (centerX !== null && centerY !== null && mapContainer) {
+                    const rect = mapContainer.getBoundingClientRect();
+                    const containerCenterX = rect.left + rect.width / 2;
+                    const containerCenterY = rect.top + rect.height / 2;
+                    
+                    const zoomRatio = currentZoom / oldZoom;
+                    translateX = (translateX + (centerX - containerCenterX)) * zoomRatio - (centerX - containerCenterX);
+                    translateY = (translateY + (centerY - containerCenterY)) * zoomRatio - (centerY - containerCenterY);
+                }
+                
+                applyTransform();
+                updateCursor();
+            }
+
+            // Open modal when VIEW MAP button is clicked
+            if (viewMapBtn) {
+                viewMapBtn.addEventListener('click', function() {
+                    mapModal.style.display = 'flex';
+                    document.body.style.overflow = 'hidden';
+                    // Reset zoom when opening
+                    setTimeout(() => {
+                        resetMapTransform();
+                    }, 100);
+                });
+            }
+
+            // Close modal when close button is clicked
+            if (closeMapModal) {
+                closeMapModal.addEventListener('click', function() {
+                    mapModal.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                    resetMapTransform();
+                });
+            }
+
+            // Close modal when clicking outside the modal content
+            if (mapModal) {
+                mapModal.addEventListener('click', function(e) {
+                    if (e.target === mapModal) {
+                        mapModal.style.display = 'none';
+                        document.body.style.overflow = 'auto';
+                        resetMapTransform();
+                    }
+                });
+            }
+
+            // Close modal with Escape key
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape' && mapModal.style.display === 'flex') {
+                    mapModal.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                    resetMapTransform();
+                }
+            });
+
+            // Zoom controls
+            if (zoomInBtn) {
+                zoomInBtn.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    zoomMap(1.2);
+                });
+            }
+
+            if (zoomOutBtn) {
+                zoomOutBtn.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    zoomMap(0.8);
+                });
+            }
+
+            if (zoomResetBtn) {
+                zoomResetBtn.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    resetMapTransform();
+                });
+            }
+
+            // Mouse wheel zoom
+            if (mapContainer) {
+                mapContainer.addEventListener('wheel', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const delta = e.deltaY > 0 ? 0.9 : 1.1;
+                    zoomMap(delta, e.clientX, e.clientY);
+                }, { passive: false });
+            }
+
+            // Update cursor based on zoom level
+            function updateCursor() {
+                if (mapContainer) {
+                    if (currentZoom > 1) {
+                        mapContainer.style.cursor = isDragging ? 'grabbing' : 'grab';
+                    } else {
+                        mapContainer.style.cursor = 'default';
+                    }
+                }
+            }
+
+            // Mouse drag to pan
+            if (mapContainer) {
+                mapContainer.addEventListener('mousedown', function(e) {
+                    if (e.button === 0 && currentZoom > 1) { // Left mouse button only, and zoomed in
+                        isDragging = true;
+                        mapContainer.style.cursor = 'grabbing';
+                        mapContainer.classList.add('dragging');
+                        startX = e.clientX - translateX;
+                        startY = e.clientY - translateY;
+                        e.preventDefault();
+                        e.stopPropagation();
+                    }
+                });
+
+                document.addEventListener('mouseleave', function() {
+                    if (isDragging) {
+                        isDragging = false;
+                        if (mapContainer) {
+                            mapContainer.classList.remove('dragging');
+                            updateCursor();
+                        }
+                    }
+                });
+
+                document.addEventListener('mouseup', function() {
+                    if (isDragging) {
+                        isDragging = false;
+                        if (mapContainer) {
+                            mapContainer.classList.remove('dragging');
+                            updateCursor();
+                        }
+                    }
+                });
+
+                document.addEventListener('mousemove', function(e) {
+                    if (!isDragging) return;
+                    e.preventDefault();
+                    translateX = e.clientX - startX;
+                    translateY = e.clientY - startY;
+                    applyTransform();
+                });
+
+                // Update cursor on hover
+                mapContainer.addEventListener('mouseenter', function() {
+                    updateCursor();
+                });
+            }
+
+            // Touch events for pan and zoom
+            if (mapContainer) {
+                let touchStartX, touchStartY;
+                
+                mapContainer.addEventListener('touchstart', function(e) {
+                    if (e.touches.length === 1) {
+                        // Single touch - start panning
+                        const touch = e.touches[0];
+                        touchStartX = touch.clientX - translateX;
+                        touchStartY = touch.clientY - translateY;
+                        isDragging = true;
+                    } else if (e.touches.length === 2) {
+                        // Two touches - start pinch zoom
+                        e.preventDefault();
+                        const touch1 = e.touches[0];
+                        const touch2 = e.touches[1];
+                        lastTouchDistance = Math.hypot(
+                            touch2.clientX - touch1.clientX,
+                            touch2.clientY - touch1.clientY
+                        );
+                        lastTouchCenterX = (touch1.clientX + touch2.clientX) / 2;
+                        lastTouchCenterY = (touch1.clientY + touch2.clientY) / 2;
+                    }
+                }, { passive: false });
+
+                mapContainer.addEventListener('touchmove', function(e) {
+                    if (e.touches.length === 1 && isDragging) {
+                        // Single touch - panning
+                        e.preventDefault();
+                        const touch = e.touches[0];
+                        translateX = touch.clientX - touchStartX;
+                        translateY = touch.clientY - touchStartY;
+                        applyTransform();
+                    } else if (e.touches.length === 2) {
+                        // Two touches - pinch zoom
+                        e.preventDefault();
+                        e.stopPropagation();
+                        const touch1 = e.touches[0];
+                        const touch2 = e.touches[1];
+                        const currentDistance = Math.hypot(
+                            touch2.clientX - touch1.clientX,
+                            touch2.clientY - touch1.clientY
+                        );
+                        const centerX = (touch1.clientX + touch2.clientX) / 2;
+                        const centerY = (touch1.clientY + touch2.clientY) / 2;
+                        
+                        if (lastTouchDistance > 0) {
+                            const zoomFactor = currentDistance / lastTouchDistance;
+                            zoomMap(zoomFactor, centerX, centerY);
+                        }
+                        lastTouchDistance = currentDistance;
+                        lastTouchCenterX = centerX;
+                        lastTouchCenterY = centerY;
+                    }
+                }, { passive: false });
+
+                mapContainer.addEventListener('touchend', function(e) {
+                    if (e.touches.length === 0) {
+                        isDragging = false;
+                        lastTouchDistance = 0;
+                    } else if (e.touches.length === 1) {
+                        // Update touch start position for remaining touch
+                        const touch = e.touches[0];
+                        touchStartX = touch.clientX - translateX;
+                        touchStartY = touch.clientY - translateY;
+                    }
+                });
+            }
+
+            // Prevent background zoom when modal is open
+            if (mapModal) {
+                mapModal.addEventListener('wheel', function(e) {
+                    e.stopPropagation();
+                }, { passive: false });
+
+                mapModal.addEventListener('touchmove', function(e) {
+                    if (e.target.closest('.map-container')) {
+                        e.stopPropagation();
+                    }
+                }, { passive: false });
+            }
+        </script>
+</body>
+</html>

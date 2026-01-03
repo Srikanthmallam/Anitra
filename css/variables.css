@@ -1,0 +1,77 @@
+/* CSS Variables - Design Tokens */
+/* Update these values based on your Figma design */
+
+:root {
+  /* Colors - Extracted from Dashboard Design */
+  --color-primary: #DC2626;           /* Red - Logo */
+  --color-secondary: #6B7280;        /* Grey - Secondary text */
+  --color-accent: #10B981;           /* Green - Active states, buttons */
+  --color-text: #1F2937;             /* Dark grey - Main text */
+  --color-text-light: #6B7280;       /* Light grey - Secondary text */
+  --color-background: #FFFFFF;        /* White - Main background */
+  --color-background-alt: #F9FAFB;   /* Very light grey - Page background */
+  --color-sidebar: #FFFFFF;          /* Dark grey - Sidebar background */
+  --color-border: #E5E7EB;           /* Light grey - Borders */
+  
+  /* Card Background Colors */
+  --color-card-pink: #FEF2F2;        /* Very light pink */
+  --color-card-yellow: #FEF9E7;       /* Very light yellow/beige */
+  --color-card-blue: #EFF6FF;        /* Very light blue */
+  --color-card-green: #F0FDF4;       /* Very light green */
+  
+  /* Chart Colors */
+  --color-chart-yellow: #FBBF24;     /* Yellow */
+  --color-chart-blue: #3B82F6;       /* Blue */
+  --color-chart-orange: #F97316;     /* Orange */
+  --color-chart-dark-blue: #1E40AF;  /* Dark blue */
+  
+  /* Typography - Update from Figma */
+  --font-primary: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-secondary: Georgia, serif;
+  
+  --font-size-xs: 0.75rem;    /* 12px */
+  --font-size-sm: 0.875rem;   /* 14px */
+  --font-size-base: 1rem;     /* 16px */
+  --font-size-lg: 1.125rem;   /* 18px */
+  --font-size-xl: 1.25rem;    /* 20px */
+  --font-size-2xl: 1.5rem;    /* 24px */
+  --font-size-3xl: 1.875rem;  /* 30px */
+  --font-size-4xl: 2.25rem;   /* 36px */
+  --font-size-5xl: 3rem;      /* 48px */
+  
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+  
+  /* Spacing - Update from Figma */
+  --spacing-xs: 0.25rem;   /* 4px */
+  --spacing-sm: 0.5rem;    /* 8px */
+  --spacing-md: 1rem;      /* 16px */
+  --spacing-lg: 1.5rem;    /* 24px */
+  --spacing-xl: 2rem;      /* 32px */
+  --spacing-2xl: 3rem;     /* 48px */
+  --spacing-3xl: 4rem;     /* 64px */
+  --spacing-4xl: 6rem;     /* 96px */
+  
+  /* Border Radius */
+  --radius-sm: 0.25rem;    /* 4px */
+  --radius-md: 0.5rem;     /* 8px */
+  --radius-lg: 1rem;       /* 16px */
+  --radius-full: 9999px;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  
+  /* Transitions */
+  --transition-fast: 150ms ease-in-out;
+  --transition-base: 300ms ease-in-out;
+  --transition-slow: 500ms ease-in-out;
+  
+  /* Breakpoints (for reference in media queries) */
+  --breakpoint-mobile: 768px;
+  --breakpoint-tablet: 1024px;
+  --breakpoint-desktop: 1280px;
+}
+

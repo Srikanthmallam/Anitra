@@ -1,0 +1,1432 @@
+/* Responsive Design - Media Queries */
+
+/* Import main styles */
+@import url('style.css');
+
+/* Mobile First Approach */
+
+/* Tablet and below (768px and below) */
+@media screen and (max-width: 768px) {
+  /* Applicant Report Page - Tablet */
+  .applicant-report-page {
+    padding: 20px 16px;
+  }
+  
+  .applicant-report-container {
+    padding: 20px;
+  }
+  
+  .applicant-report-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+  }
+  
+  .applicant-report-title {
+    font-size: 22px;
+  }
+  
+  .btn-download-report {
+    width: auto;
+    min-width: 160px;
+  }
+  
+  .report-section-content {
+    padding: 20px;
+  }
+  
+  .applicant-image {
+    width: 160px;
+    height: 160px;
+  }
+  
+  .bank-loan-content {
+    flex-direction: row;
+    gap: 32px;
+  }
+  
+  .bank-loan-column {
+    flex: 1;
+  }
+  
+  :root {
+    --font-size-4xl: 2rem;   /* 32px */
+    --font-size-3xl: 1.5rem; /* 24px */
+    --font-size-2xl: 1.25rem; /* 20px */
+  }
+  
+  body {
+    flex-direction: column;
+  }
+  
+  /* Sidebar becomes horizontal on mobile */
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    height: 70px;
+    flex-direction: row;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    top: auto;
+    padding: var(--spacing-sm) 0;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    display: flex;
+    background-color: var(--color-sidebar);
+    border-right: none;
+    border-top: 1px solid var(--color-border);
+    align-items: center;
+    justify-content: space-around;
+    bottom: 0;
+    height: 70px;
+  }
+  
+  .sidebar-logo {
+    display: none; /* Hide logo on mobile bottom nav */
+  }
+  
+  .logo-icon {
+    margin-bottom: 0;
+    margin-right: var(--spacing-xs);
+  }
+  
+  .sidebar-nav {
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    flex: 1;
+    gap: var(--spacing-sm);
+    position: relative;
+    padding: 0 var(--spacing-sm);
+    width: 100%;
+    height: auto;
+    min-height: auto;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+  
+  .sidebar-nav > .nav-icon:not(.nav-icon-bottom) {
+    margin-bottom: 0;
+  }
+  
+  .nav-icon-bottom {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+  
+  .nav-icon {
+    position: relative;
+    width: 44px;
+    height: 44px;
+    left: auto;
+    top: auto;
+    opacity: 0.5;
+    flex-shrink: 0;
+  }
+  
+  .nav-icon.active {
+    opacity: 1;
+  }
+  
+  .nav-icon.active::before {
+    display: none; /* Hide left bar on mobile bottom nav */
+  }
+  
+  .nav-icon.active img {
+    filter: brightness(0) saturate(100%) invert(47%) sepia(95%) saturate(1200%) hue-rotate(60deg) brightness(95%) contrast(90%);
+  }
+  
+  .nav-icon img {
+    width: 24px;
+    height: 24px;
+  }
+  
+  /* Main content adjusts for bottom sidebar */
+  .main-content {
+    margin-left: 0;
+    width: 100%;
+    margin-bottom: 70px;
+    margin-top: 0;
+  }
+  
+  /* Header adjustments */
+  header {
+    width: 100%;
+    left: 0;
+    height: auto;
+    min-height: 84px;
+    padding: var(--spacing-md) var(--spacing-sm);
+    flex-wrap: wrap;
+    position: relative;
+  }
+  
+  .header-left {
+    height: auto;
+    min-height: 34px;
+  }
+  
+  .header-logo {
+    height: 28px;
+  }
+  
+  .header-brand-name {
+    font-size: var(--font-size-sm);
+  }
+  
+  .header-right {
+    gap: var(--spacing-md);
+  }
+  
+  .header-icon,
+  .profile-picture {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .container {
+    padding: 0 var(--spacing-sm);
+  }
+  
+  /* Dashboard Section */
+  .dashboard-section {
+    padding: var(--spacing-md);
+  }
+  
+  .dashboard-title {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+  
+  /* Filters Wrapper - Stack on mobile */
+  .filters-wrapper {
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  
+  .filter-input-wrapper {
+    width: 100%;
+  }
+  
+  /* Grid adjustments */
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  /* Section header */
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+  }
+  
+  .section-actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+  
+  .btn-view-map,
+  .date-range-input {
+    width: 100%;
+  }
+  
+  /* Dashboard Cards */
+  .dashboard-card {
+    height: auto;
+    min-height: 140px;
+    padding: 20px;
+  }
+  
+  .card-value {
+    font-size: 24px;
+  }
+  
+  /* Animal Category Section */
+  .animal-progress-wrapper {
+    flex-direction: column;
+    height: auto;
+    min-height: 150px;
+    padding: 20px;
+  }
+  
+  .animal-progress-items-container {
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .animal-progress-bar {
+    height: 36px;
+  }
+  
+  /* District Zone Section */
+  .district-zone-section {
+    padding: 20px;
+  }
+  
+  .district-zone-cards {
+    gap: 12px;
+  }
+  
+  .district-zone-row-1,
+  .district-zone-row-2 {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  /* Breed Wise Sale Section */
+  .breed-wise-section {
+    padding: 20px;
+  }
+  
+  .chart-filters {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+  
+  .chart-filters .filter-dropdown {
+    width: 100%;
+  }
+  
+  .chart-wrapper {
+    max-width: 100%;
+  }
+  
+  .chart-legend {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  /* Reports Page Header */
+  .reports-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+  }
+  
+  .reports-actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+  
+  .btn-download,
+  .btn-reload {
+    width: 100%;
+    justify-content: center;
+    font-size: 14px;
+    padding: 10px 16px;
+  }
+  
+  /* Report Filters Container */
+  .report-filters-container {
+    padding: 16px;
+    min-height: auto;
+  }
+  
+  /* Report Tabs */
+  .report-tabs {
+    flex-wrap: wrap;
+    gap: 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin-bottom: 12px;
+  }
+  
+  .report-tab {
+    padding: 10px 12px;
+    font-size: 12px;
+    white-space: nowrap;
+    min-width: auto;
+    flex: 1;
+    min-width: 100px;
+  }
+  
+  /* Filters Wrapper on Reports Page */
+  .filters-wrapper-1 {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .filter-input-wrapper {
+    width: 100%;
+  }
+  
+  /* Summary Cards on Reports Page */
+  .reports-page .grid-4 {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .reports-page .dashboard-card {
+    height: auto;
+    min-height: 100px;
+    padding: 16px;
+  }
+  
+  /* Data Table */
+  .table-container {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin-top: 12px;
+  }
+  
+  .data-table {
+    min-width: 1000px;
+  }
+  
+  .data-table th,
+  .data-table td {
+    padding: 10px 12px;
+    font-size: 11px;
+  }
+  
+  .th-content {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  
+  .sort-icon {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .action-buttons {
+    flex-wrap: wrap;
+    gap: 4px;
+    justify-content: center;
+  }
+  
+  .action-btn {
+    padding: 4px 8px;
+    font-size: 11px;
+  }
+  
+  .edit-btn,
+  .delete-btn {
+    min-width: 28px;
+    min-height: 28px;
+    padding: 4px;
+  }
+  
+  .edit-btn img,
+  .delete-btn img {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .view-btn {
+    font-size: 14px;
+  }
+  
+  /* Typography adjustments */
+  h1 {
+    font-size: var(--font-size-3xl);
+  }
+  
+  h2 {
+    font-size: var(--font-size-2xl);
+  }
+  
+  .section-title-medium {
+    font-size: 16px;
+  }
+  
+  /* Reports Page Section Title */
+  .reports-page .section-title-medium {
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+  
+  /* Applicant Report Page - Tablet (768px and below) */
+  .applicant-report-page {
+    padding: 20px 16px;
+  }
+  
+  .applicant-report-container {
+    padding: 20px;
+  }
+  
+  .applicant-report-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+  }
+  
+  .applicant-report-title {
+    font-size: 22px;
+  }
+  
+  .btn-download-report {
+    width: auto;
+    min-width: 160px;
+  }
+  
+  .report-section-content {
+    padding: 20px;
+  }
+  
+  .applicant-image {
+    width: 160px;
+    height: 160px;
+  }
+  
+  .bank-loan-content {
+    flex-direction: row;
+    gap: 32px;
+  }
+  
+  .bank-loan-column {
+    flex: 1;
+  }
+  
+  /* Animal Details - Tablet */
+  .animal-top-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  
+  .animal-images-top {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  
+  .animal-images-bottom {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+  
+  /* Veterinary Details - Tablet */
+  .vet-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  
+  .vet-doctor {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+}
+
+/* Mobile (480px and below) */
+@media screen and (max-width: 480px) {
+  html {
+    font-size: 14px;
+  }
+  
+  .sidebar {
+    height: 60px;
+    padding: var(--spacing-xs) 0;
+    display: flex;
+    background-color: var(--color-sidebar);
+    bottom: 0;
+  }
+  
+  .sidebar-nav {
+    gap: var(--spacing-xs);
+    padding: 0 var(--spacing-xs);
+  }
+  
+  .logo-text {
+    font-size: var(--font-size-xs);
+  }
+  
+  .logo-icon {
+    width: 32px;
+    height: 32px;
+    font-size: var(--font-size-lg);
+  }
+  
+  .nav-icon {
+    width: 40px;
+    height: 40px;
+    opacity: 0.5;
+  }
+  
+  .nav-icon.active {
+    opacity: 1;
+  }
+  
+  .nav-icon img {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .main-content {
+    margin-bottom: 60px;
+  }
+  
+  .container {
+    padding: 0 var(--spacing-xs);
+  }
+  
+  .dashboard-section {
+    padding: var(--spacing-sm);
+  }
+  
+  .dashboard-title {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+  
+  .filters-wrapper {
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  
+  section {
+    padding: var(--spacing-lg) 0;
+  }
+  
+  .card,
+  .dashboard-card {
+    padding: var(--spacing-md);
+    min-height: 120px;
+  }
+  
+  .card-value {
+    font-size: var(--font-size-2xl);
+  }
+  
+  .card-label {
+    font-size: 16px;
+  }
+  
+  .animal-progress-wrapper {
+    padding: 16px;
+  }
+  
+  .district-zone-section,
+  .breed-wise-section {
+    padding: 16px;
+  }
+  
+  .chart-wrapper {
+    max-width: 240px;
+  }
+  
+  .btn-view-map {
+    font-size: 12px;
+    padding: 8px 16px;
+  }
+  
+  .date-range-input,
+  .filter-dropdown {
+    font-size: 12px;
+  }
+  
+  /* Reports Page - Mobile */
+  .reports-header {
+    margin-bottom: 12px;
+  }
+  
+  .reports-actions {
+    gap: 10px;
+  }
+  
+  .btn-download,
+  .btn-reload {
+    font-size: 14px;
+    padding: 10px 14px;
+  }
+  
+  .btn-download img,
+  .btn-reload img {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .report-filters-container {
+    padding: 12px;
+  }
+  
+  .report-tab {
+    padding: 8px 10px;
+    font-size: 11px;
+    min-width: 80px;
+  }
+  
+  .filters-wrapper-1 {
+    gap: 10px;
+  }
+  
+  .reports-page .dashboard-card {
+    min-height: 90px;
+    padding: 12px;
+  }
+  
+  .data-table {
+    min-width: 800px;
+  }
+  
+  .data-table th,
+  .data-table td {
+    padding: 8px 10px;
+    font-size: 10px;
+  }
+  
+  .action-buttons {
+    gap: 3px;
+  }
+  
+  .edit-btn,
+  .delete-btn {
+    min-width: 24px;
+    min-height: 24px;
+    padding: 3px;
+  }
+  
+  .edit-btn img,
+  .delete-btn img {
+    width: 16px;
+    height: 16px;
+  }
+  
+  .view-btn {
+    font-size: 12px;
+  }
+  
+  /* Reports Page Section Title - Small Mobile */
+  .reports-page .section-title-medium {
+    font-size: 13px;
+    margin-bottom: 10px;
+  }
+  
+  /* Applicant Report Page - Small Mobile */
+  .applicant-report-page {
+    padding: 16px 12px;
+  }
+  
+  .applicant-report-container {
+    padding: 16px;
+  }
+  
+  .applicant-report-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+  
+  .applicant-report-title {
+    font-size: 18px;
+  }
+  
+  .btn-download-report {
+    width: 100%;
+    font-size: 14px;
+    padding: 10px 16px;
+  }
+  
+  .applicant-report-logo {
+    margin-bottom: 20px;
+  }
+  
+  .applicant-report-logo .logo-icon {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .applicant-report-logo .logo-text {
+    font-size: 18px;
+  }
+  
+  .report-section {
+    margin-bottom: 20px;
+  }
+  
+  .report-section-header {
+    font-size: 14px;
+    padding: 12px 16px;
+  }
+  
+  .report-section-content {
+    flex-direction: column;
+    gap: 20px;
+    padding: 16px;
+  }
+  
+  .applicant-info {
+    width: 100%;
+  }
+  
+  .applicant-image {
+    width: 140px;
+    height: 140px;
+    align-self: center;
+  }
+  
+  .bank-loan-content {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .bank-loan-column {
+    width: 100%;
+  }
+  
+  .info-row {
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 12px;
+  }
+  
+  .info-label {
+    min-width: auto;
+    font-size: 12px;
+  }
+  
+  .info-value {
+    font-size: 13px;
+  }
+  
+  /* Animal Details - Mobile */
+  .animal-details-content {
+    gap: 16px;
+  }
+  
+  .animal-top-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .animal-info {
+    width: 100%;
+  }
+  
+  .animal-info .info-row {
+    margin-bottom: 12px;
+  }
+  
+  .animal-images-top {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    width: 100%;
+  }
+  
+  .animal-images-bottom {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    width: 100%;
+  }
+  
+  /* Veterinary Details - Mobile */
+  .veterinary-details {
+    gap: 20px;
+  }
+  
+  .vet-summary {
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 20px;
+  }
+  
+  .vet-summary-left,
+  .vet-summary-right {
+    width: 100%;
+  }
+  
+  .vet-name-value {
+    font-size: 16px;
+  }
+  
+  .vet-name-row {
+    flex-direction: column;
+    gap: 4px;
+  }
+  
+  .vet-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .vet-card {
+    padding: 12px;
+  }
+  
+  .vet-card h4 {
+    font-size: 12px;
+    margin-bottom: 12px;
+  }
+  
+  .vet-card .info-row {
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+  
+  .vet-doctor {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 16px;
+  }
+  
+  .vet-doc-1 {
+    padding: 16px;
+  }
+  
+  .vet-doc-1 strong {
+    font-size: 13px;
+    margin-bottom: 12px;
+    display: block;
+  }
+  
+  .vet-doc-1 p {
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+  
+  .vet-label {
+    font-size: 12px;
+    min-width: 120px;
+  }
+  
+  .vet-signature {
+    padding: 12px;
+  }
+  
+  .signature-title {
+    font-size: 12px;
+  }
+  
+  .signature-label {
+    font-size: 12px;
+  }
+  
+  .signature-name {
+    font-size: 12px;
+  }
+}
+
+/* Small Mobile (360px and below) */
+@media screen and (max-width: 360px) {
+  .dashboard-section {
+    padding: 12px;
+  }
+  
+  .dashboard-title {
+    font-size: 16px;
+  }
+  
+  .card-value {
+    font-size: 20px;
+  }
+  
+  .card-label {
+    font-size: 14px;
+  }
+  
+  .chart-wrapper {
+    max-width: 200px;
+  }
+  
+  /* Applicant Report Page - Small Mobile */
+  .applicant-report-page {
+    padding: 12px 10px;
+  }
+  
+  .applicant-report-container {
+    padding: 12px;
+  }
+  
+  .applicant-report-title {
+    font-size: 16px;
+  }
+  
+  .applicant-report-logo .logo-icon {
+    width: 28px;
+    height: 28px;
+  }
+  
+  .applicant-report-logo .logo-text {
+    font-size: 16px;
+  }
+  
+  .report-section-header {
+    font-size: 12px;
+    padding: 10px 12px;
+  }
+  
+  .report-section-content {
+    padding: 12px;
+    gap: 16px;
+  }
+  
+  .applicant-image {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .info-label {
+    font-size: 11px;
+  }
+  
+  .info-value {
+    font-size: 12px;
+  }
+  
+  .animal-images-top {
+    gap: 10px;
+  }
+  
+  .animal-images-bottom {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  
+  .vet-card {
+    padding: 10px;
+  }
+  
+  .vet-card h4 {
+    font-size: 11px;
+  }
+  
+  .vet-doctor {
+    padding: 12px;
+  }
+}
+
+/* Tablet (768px to 1024px) */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+  .header-left {
+    flex-wrap: wrap;
+  }
+  
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+  
+  .dashboard-section {
+    padding: var(--spacing-lg);
+  }
+  
+  .district-zone-row-1 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .district-zone-row-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .animal-progress-items-container {
+    flex-direction: row;
+  }
+  
+  .chart-wrapper {
+    max-width: 320px;
+  }
+  
+  /* Reports Page - Tablet */
+  .reports-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .reports-actions {
+    flex-direction: row;
+    width: auto;
+    gap: 12px;
+  }
+  
+  .btn-download,
+  .btn-reload {
+    width: auto;
+    min-width: 100px;
+  }
+  
+  .report-tabs {
+    flex-wrap: nowrap;
+  }
+  
+  .report-tab {
+    flex: 1;
+    min-width: 120px;
+  }
+  
+  .filters-wrapper-1 {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  
+  .filter-input-wrapper {
+    flex: 1;
+    min-width: 150px;
+  }
+  
+  .reports-page .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .data-table {
+    min-width: 900px;
+  }
+  
+  .table-container {
+    overflow-x: auto;
+  }
+  
+  /* Applicant Report Page - Tablet */
+  .applicant-report-page {
+    padding: 24px 20px;
+  }
+  
+  .applicant-report-container {
+    padding: 24px;
+  }
+  
+  .applicant-image {
+    width: 170px;
+    height: 170px;
+  }
+  
+  .bank-loan-content {
+    gap: 48px;
+  }
+  
+  .animal-top-row {
+    gap: 28px;
+  }
+  
+  .vet-grid {
+    gap: 24px;
+  }
+  
+  .vet-doctor {
+    gap: 40px;
+  }
+}
+
+/* Small Desktop (1024px to 1280px) */
+@media screen and (min-width: 1025px) and (max-width: 1280px) {
+  .container {
+    max-width: 1200px;
+  }
+  
+  .grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .chart-wrapper {
+    max-width: 300px;
+  }
+  
+  /* Reports Page - Small Desktop */
+  .reports-page .grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .filters-wrapper-1 {
+    flex-direction: row;
+    flex-wrap: nowrap;
+  }
+  
+  .filter-input-wrapper {
+    flex: 1;
+  }
+  
+  .data-table {
+    min-width: 1100px;
+  }
+}
+
+/* Desktop (1280px and above) */
+@media screen and (min-width: 1281px) {
+  .container {
+    max-width: 1400px;
+  }
+  
+  .chart-wrapper {
+    max-width: 280px;
+  }
+  
+  /* Reports Page - Desktop */
+  .reports-page .grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .filters-wrapper-1 {
+    flex-direction: row;
+    flex-wrap: nowrap;
+  }
+  
+  .filter-input-wrapper {
+    flex: 1;
+    max-width: none;
+  }
+  
+  .data-table {
+    min-width: 1200px;
+  }
+  
+  .table-container {
+    overflow-x: auto;
+  }
+  
+  /* Applicant Report Page - Desktop */
+  .applicant-report-page {
+    padding: 32px 24px;
+  }
+  
+  .applicant-report-container {
+    padding: 24px;
+  }
+  
+  .applicant-image {
+    width: 180px;
+    height: 180px;
+  }
+  
+  .bank-loan-content {
+    gap: 64px;
+  }
+  
+  .animal-top-row {
+    gap: 32px;
+  }
+  
+  .vet-grid {
+    gap: 25px;
+  }
+  
+  .vet-doctor {
+    gap: 48px;
+  }
+}
+
+/* Large Desktop (1440px and above) */
+@media screen and (min-width: 1440px) {
+  .container {
+    max-width: 1600px;
+  }
+  
+  .dashboard-section {
+    padding: 32px 28px;
+  }
+}
+
+/* Landscape orientation adjustments */
+@media screen and (orientation: landscape) and (max-height: 500px) {
+  .sidebar {
+    height: 60px;
+  }
+  
+  .main-content {
+    margin-bottom: 60px;
+  }
+  
+  section {
+    padding: var(--spacing-lg) 0;
+  }
+  
+  .dashboard-card {
+    min-height: 120px;
+    padding: 16px;
+  }
+}
+
+/* Map Modal Responsive Styles */
+@media screen and (max-width: 768px) {
+  .map-modal-content {
+    max-width: 90%;
+    max-height: 80vh;
+  }
+  
+  .map-zoom-controls {
+    top: 45px;
+    right: 15px;
+    gap: 6px;
+  }
+  
+  .zoom-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+  }
+  
+  .zoom-btn.zoom-in {
+    font-size: 22px;
+  }
+  
+  .zoom-btn.zoom-out {
+    font-size: 26px;
+  }
+  
+  .map-container {
+    padding: 50px 15px 15px 15px;
+  }
+  
+  .india-map-image {
+    max-width: 95%;
+    max-height: 80vh;
+  }
+  
+  .map-modal-close {
+    top: 8px;
+    right: 8px;
+    font-size: 24px;
+    width: 28px;
+    height: 28px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .map-modal {
+    padding: 10px;
+  }
+  
+  .map-modal-content {
+    max-width: 95%;
+    max-height: 85vh;
+    border-radius: 4px;
+  }
+  
+  .map-zoom-controls {
+    top: 40px;
+    right: 10px;
+    gap: 5px;
+  }
+  
+  .zoom-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+  
+  .zoom-btn.zoom-in {
+    font-size: 20px;
+  }
+  
+  .zoom-btn.zoom-out {
+    font-size: 24px;
+  }
+  
+  .zoom-btn.zoom-reset {
+    font-size: 16px;
+  }
+  
+  .map-container {
+    padding: 40px 10px 10px 10px;
+  }
+  
+  .india-map-image {
+    max-width: 98%;
+    max-height: 85vh;
+  }
+  
+  .map-modal-close {
+    top: 6px;
+    right: 6px;
+    font-size: 22px;
+    width: 26px;
+    height: 26px;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .map-modal {
+    padding: 5px;
+  }
+  
+  .map-modal-content {
+    max-width: 98%;
+  }
+  
+  .map-zoom-controls {
+    top: 35px;
+    right: 8px;
+    gap: 4px;
+  }
+  
+  .zoom-btn {
+    width: 30px;
+    height: 30px;
+    font-size: 14px;
+  }
+  
+  .zoom-btn.zoom-in {
+    font-size: 18px;
+  }
+  
+  .zoom-btn.zoom-out {
+    font-size: 22px;
+  }
+  
+  .map-container {
+    padding: 35px 8px 8px 8px;
+  }
+  
+  .india-map-image {
+    max-width: 95%;
+    max-height: 70vh;
+  }
+  
+  .map-modal-close {
+    top: 4px;
+    right: 4px;
+    font-size: 20px;
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* Print styles */
+@media print {
+  header,
+  footer,
+  .sidebar,
+  .section-actions {
+    display: none;
+  }
+  
+  body {
+    color: black;
+    background: white;
+  }
+  
+  .main-content {
+    margin-left: 0;
+    margin-top: 0;
+  }
+  
+  a {
+    color: black;
+    text-decoration: underline;
+  }
+  
+  .dashboard-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  
+  .map-modal {
+    display: none !important;
+  }
+}

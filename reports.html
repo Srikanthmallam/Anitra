@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Application Reports - Anitra">
+        <title>Application Reports - Anitra</title>
+
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+        <!-- CSS Files -->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/responsive.css">
+    </head>
+    <body>
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <div class="nav-icon" title="Menu">
+                    <img src="assets/icons/sidebaricon-1.svg" alt="Menu">
+                </div>
+                <a href="index.html" class="nav-icon" title="Dashboard">
+                    <img src="assets/icons/sidebaricon-2.svg" alt="Dashboard">
+                </a>
+                <a href="reports.html" class="nav-icon active" title="Reports">
+                    <img src="assets/icons/sidebaricon-3.svg" alt="Reports">
+                </a>
+                <div class="nav-icon" title="Settings">
+                    <img src="assets/icons/sidebaricon-4.svg" alt="Settings">
+                </div>
+                <div class="nav-icon nav-icon-bottom" title="Logout">
+                    <img src="assets/icons/power.svg" alt="Logout">
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header>
+                <!-- Left Section: Logo and Brand Name -->
+                <div class="header-left">
+                    <div class="header-logo">
+                        <img src="assets/icons/logo1.svg" alt="Anitra Logo">
+                    </div>
+                    <div class="header-brand-name">anitra</div>
+                </div>
+
+                <!-- Right Section: Icon and Profile -->
+                <div class="header-right">
+                    <div class="header-icon">
+                        <img src="assets/icons/header-icon-1.svg" alt="Header Icon">
+                    </div>
+                    <img src="assets/images/profile image.jpg" alt="Profile" class="profile-picture">
+                </div>
+            </header>
+
+            <!-- Reports Content -->
+            <div class="dashboard-section reports-page">
+                <!-- Page Header with Title and Action Buttons -->
+                <div class="reports-header">
+                    <h1 class="dashboard-title">Application Reports</h1>
+                    <div class="reports-actions">
+                        <button class="btn-download">
+                            <img src="assets/icons/download-iocn.svg" alt="Download">
+                            <span>Download</span>
+                        </button>
+                        <button class="btn-reload">
+                            <img src="assets/icons/reload.svg" alt="Reload">
+                            <span>Reload</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Report Tabs and Filters Container -->
+                <div class="report-filters-container">
+                <!-- Navigation Tabs -->
+                <div class="report-tabs">
+                    <button class="report-tab" data-tab="state">State Report</button>
+                    <button class="report-tab" data-tab="zone">Zone Report</button>
+                    <button class="report-tab active" data-tab="district">District Report</button>
+                    <button class="report-tab" data-tab="branch">Branch Report</button>
+                </div>
+
+                    <!-- Filters Section -->
+                    <div class="filters-wrapper-1">
+                        <div class="filter-input-wrapper">
+                            <label class="filter-input-label">State</label>
+                            <select class="filter-input">
+                                <option>Select</option>
+                            </select>
+                        </div>
+                        <div class="filter-input-wrapper">
+                            <label class="filter-input-label">Zone</label>
+                            <select class="filter-input">
+                                <option>Select</option>
+                            </select>
+                        </div>
+                        <div class="filter-input-wrapper">
+                            <label class="filter-input-label">District</label>
+                            <select class="filter-input">
+                                <option>Select</option>
+                            </select>
+                        </div>
+                        <div class="filter-input-wrapper">
+                            <label class="filter-input-label">Branch</label>
+                            <select class="filter-input">
+                                <option>Select</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Summary Cards -->
+                <div class="grid grid-4" style="margin-bottom: 32px;">
+                    <div class="dashboard-card pink">
+                        <div class="card-label">Total Applicants</div>
+                        <div class="card-value">300</div>
+                    </div>
+                    <div class="dashboard-card yellow">
+                        <div class="card-label">Total Reports</div>
+                        <div class="card-value">150</div>
+                    </div>
+                    <div class="dashboard-card blue">
+                        <div class="card-label">Animals Vet Certified</div>
+                        <div class="card-value">100</div>
+                    </div>
+                    <div class="dashboard-card green">
+                        <div class="card-label">Total Loan Value</div>
+                        <div class="card-value">Rs. 2.2 Cr</div>
+                    </div>
+                </div>
+
+                <!-- Section Title -->
+                <h2 class="section-title-medium" id="section-title" style="margin-bottom: 16px;">District Reports</h2>
+
+                <!-- Data Table -->
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th class="col-applicant-name">
+                                    <div class="th-content">
+                                        <span>APPLICANT NAME</span>
+                                        <img src="assets/icons/table filter arrows.svg" alt="Sort" class="sort-icon">
+                                    </div>
+                                </th>
+                                <th class="col-app-no">
+                                    <div class="th-content">
+                                        <span>APP NO.</span>
+                                        <img src="assets/icons/table filter arrows.svg" alt="Sort" class="sort-icon">
+                                    </div>
+                                </th>
+                                <th class="col-loan-amount">LOAN AMOUNT</th>
+                                <th class="col-loan-term">LOAN TERM</th>
+                                <th class="col-animal-type">
+                                    <div class="th-content">
+                                        <span>ANIMAL TYPE</span>
+                                        <img src="assets/icons/table filter arrows.svg" alt="Sort" class="sort-icon">
+                                    </div>
+                                </th>
+                                <th class="col-animal-id">ANIMAL ID</th>
+                                <th class="col-branch-name">
+                                    <div class="th-content">
+                                        <span>BRANCH NAME</span>
+                                        <img src="assets/icons/table filter arrows.svg" alt="Sort" class="sort-icon">
+                                    </div>
+                                </th>
+                                <th class="col-branch-code">
+                                    <div class="th-content">
+                                        <span>BRANCH CODE</span>
+                                        <img src="assets/icons/table filter arrows.svg" alt="Sort" class="sort-icon">
+                                    </div>
+                                </th>
+                                <th class="col-district">
+                                    <div class="th-content">
+                                        <span>DISTRICT</span>
+                                        <img src="assets/icons/table filter arrows.svg" alt="Sort" class="sort-icon">
+                                    </div>
+                                </th>
+                                <th class="col-zone-name">
+                                    <div class="th-content">
+                                        <span>ZONE NAME</span>
+                                        <img src="assets/icons/table filter arrows.svg" alt="Sort" class="sort-icon">
+                                    </div>
+                                </th>
+                                <th class="col-created-at">
+                                    <div class="th-content">
+                                        <span>CREATED AT</span>
+                                        <img src="assets/icons/table filter arrows.svg" alt="Sort" class="sort-icon">
+                                    </div>
+                                </th>
+                                <th class="col-status">
+                                    <div class="th-content">
+                                        <span>STATUS</span>
+                                        <img src="assets/icons/table filter arrows.svg" alt="Sort" class="sort-icon">
+                                    </div>
+                                </th>
+                                <th class="col-action">ACTION</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="col-applicant-name">Raju</td>
+                                <td class="col-app-no">AP20002566</td>
+                                <td class="col-loan-amount">85,000</td>
+                                <td class="col-loan-term">12 Months</td>
+                                <td class="col-animal-type">Cow(Jersey)</td>
+                                <td class="col-animal-id">ANI-325</td>
+                                <td class="col-branch-name">Somajigudo</td>
+                                <td class="col-branch-code">CN236</td>
+                                <td class="col-district">Hyderabad</td>
+                                <td class="col-zone-name">VJ Zone</td>
+                                <td class="col-created-at">2025-03-14</td>
+                                <td class="col-status"><span class="status-badge status-approved">Approved</span></td>
+                                <td class="col-action">
+                                    <div class="action-buttons">
+                                        <button class="action-btn edit-btn" title="Edit">
+                                            <img src="assets/icons/Edit.svg" alt="Edit">
+                                        </button>
+                                        <button class="action-btn delete-btn" title="Delete">
+                                            <img src="assets/icons/Delete.svg" alt="Delete">
+                                        </button>
+                                        <a href="applicant-report.html" class="action-btn view-btn">View</a>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="col-applicant-name">Raju</td>
+                                <td class="col-app-no">AP20002566</td>
+                                <td class="col-loan-amount">85,000</td>
+                                <td class="col-loan-term">12 Months</td>
+                                <td class="col-animal-type">Buffalo</td>
+                                <td class="col-animal-id">ANI-305</td>
+                                <td class="col-branch-name">Somajigudo</td>
+                                <td class="col-branch-code">CN335</td>
+                                <td class="col-district">Hyderabad</td>
+                                <td class="col-zone-name">VJ Zone</td>
+                                <td class="col-created-at">2025-03-14</td>
+                                <td class="col-status"><span class="status-badge status-approved">Approved</span></td>
+                                <td class="col-action">
+                                    <div class="action-buttons">
+                                        <button class="action-btn edit-btn" title="Edit">
+                                            <img src="assets/icons/Edit.svg" alt="Edit">
+                                        </button>
+                                        <button class="action-btn delete-btn" title="Delete">
+                                            <img src="assets/icons/Delete.svg" alt="Delete">
+                                        </button>
+                                        <a href="applicant-report.html" class="action-btn view-btn">View</a>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="col-applicant-name">Raju</td>
+                                <td class="col-app-no">AP20002566</td>
+                                <td class="col-loan-amount">85,000</td>
+                                <td class="col-loan-term">08 Months</td>
+                                <td class="col-animal-type">Cow(Jersey)</td>
+                                <td class="col-animal-id">ANI-325</td>
+                                <td class="col-branch-name">Somajigudo</td>
+                                <td class="col-branch-code">CN335</td>
+                                <td class="col-district">Hyderabad</td>
+                                <td class="col-zone-name">VJ Zone</td>
+                                <td class="col-created-at">2025-03-14</td>
+                                <td class="col-status"><span class="status-badge status-approved">Approved</span></td>
+                                <td class="col-action">
+                                    <div class="action-buttons">
+                                        <button class="action-btn edit-btn" title="Edit">
+                                            <img src="assets/icons/Edit.svg" alt="Edit">
+                                        </button>
+                                        <button class="action-btn delete-btn" title="Delete">
+                                            <img src="assets/icons/Delete.svg" alt="Delete">
+                                        </button>
+                                        <a href="applicant-report.html" class="action-btn view-btn">View</a>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="col-applicant-name">Raju</td>
+                                <td class="col-app-no">AP20002566</td>
+                                <td class="col-loan-amount">85,000</td>
+                                <td class="col-loan-term">12 Months</td>
+                                <td class="col-animal-type">Cow(Jersey)</td>
+                                <td class="col-animal-id">ANI-325</td>
+                                <td class="col-branch-name">Somajigudo</td>
+                                <td class="col-branch-code">CN335</td>
+                                <td class="col-district">Hyderabad</td>
+                                <td class="col-zone-name">VJ Zone</td>
+                                <td class="col-created-at">2025-03-14</td>
+                                <td class="col-status"><span class="status-badge status-approved">Approved</span></td>
+                                <td class="col-action">
+                                    <div class="action-buttons">
+                                        <button class="action-btn edit-btn" title="Edit">
+                                            <img src="assets/icons/Edit.svg" alt="Edit">
+                                        </button>
+                                        <button class="action-btn delete-btn" title="Delete">
+                                            <img src="assets/icons/Delete.svg" alt="Delete">
+                                        </button>
+                                        <a href="applicant-report.html" class="action-btn view-btn">View</a>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="col-applicant-name">Raju</td>
+                                <td class="col-app-no">AP20002566</td>
+                                <td class="col-loan-amount">85,000</td>
+                                <td class="col-loan-term">12 Months</td>
+                                <td class="col-animal-type">Cow(Jersey)</td>
+                                <td class="col-animal-id">ANI-325</td>
+                                <td class="col-branch-name">Somajigudo</td>
+                                <td class="col-branch-code">CN235</td>
+                                <td class="col-district">Hyderabad</td>
+                                <td class="col-zone-name">VJ Zone</td>
+                                <td class="col-created-at">2025-03-14</td>
+                                <td class="col-status"><span class="status-badge status-vet-review">Vet Review</span></td>
+                                <td class="col-action">
+                                    <div class="action-buttons">
+                                        <button class="action-btn edit-btn" title="Edit">
+                                            <img src="assets/icons/Edit.svg" alt="Edit">
+                                        </button>
+                                        <button class="action-btn delete-btn" title="Delete">
+                                            <img src="assets/icons/Delete.svg" alt="Delete">
+                                        </button>
+                                        <a href="applicant-report.html" class="action-btn view-btn">View</a>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="col-applicant-name">Raju</td>
+                                <td class="col-app-no">AP20002566</td>
+                                <td class="col-loan-amount">85,000</td>
+                                <td class="col-loan-term">12 Months</td>
+                                <td class="col-animal-type">Cow(Jersey)</td>
+                                <td class="col-animal-id">ANI-325</td>
+                                <td class="col-branch-name">Somajigudo</td>
+                                <td class="col-branch-code">CN235</td>
+                                <td class="col-district">Hyderabad</td>
+                                <td class="col-zone-name">VJ Zone</td>
+                                <td class="col-created-at">2025-03-14</td>
+                                <td class="col-status"><span class="status-badge status-pending">Pending</span></td>
+                                <td class="col-action">
+                                    <div class="action-buttons">
+                                        <button class="action-btn edit-btn" title="Edit">
+                                            <img src="assets/icons/Edit.svg" alt="Edit">
+                                        </button>
+                                        <button class="action-btn delete-btn" title="Delete">
+                                            <img src="assets/icons/Delete.svg" alt="Delete">
+                                        </button>
+                                        <a href="applicant-report.html" class="action-btn view-btn">View</a>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="col-applicant-name">Raju</td>
+                                <td class="col-app-no">AP20002566</td>
+                                <td class="col-loan-amount">85,000</td>
+                                <td class="col-loan-term">12 Months</td>
+                                <td class="col-animal-type">Cow(Jersey)</td>
+                                <td class="col-animal-id">ANI-305</td>
+                                <td class="col-branch-name">Somajigudo</td>
+                                <td class="col-branch-code">CN236</td>
+                                <td class="col-district">Hyderabad</td>
+                                <td class="col-zone-name">VJ Zone</td>
+                                <td class="col-created-at">2025-03-14</td>
+                                <td class="col-status"><span class="status-badge status-approved">Approved</span></td>
+                                <td class="col-action">
+                                    <div class="action-buttons">
+                                        <button class="action-btn edit-btn" title="Edit">
+                                            <img src="assets/icons/Edit.svg" alt="Edit">
+                                        </button>
+                                        <button class="action-btn delete-btn" title="Delete">
+                                            <img src="assets/icons/Delete.svg" alt="Delete">
+                                        </button>
+                                        <a href="applicant-report.html" class="action-btn view-btn">View</a>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="col-applicant-name">Raju</td>
+                                <td class="col-app-no">AP20002566</td>
+                                <td class="col-loan-amount">85,000</td>
+                                <td class="col-loan-term">12 Months</td>
+                                <td class="col-animal-type">Cow(Jersey)</td>
+                                <td class="col-animal-id">ANI-325</td>
+                                <td class="col-branch-name">Somajigudo</td>
+                                <td class="col-branch-code">CN335</td>
+                                <td class="col-district">Hyderabad</td>
+                                <td class="col-zone-name">VJ Zone</td>
+                                <td class="col-created-at">2025-03-14</td>
+                                <td class="col-status"><span class="status-badge status-approved">Approved</span></td>
+                                <td class="col-action">
+                                    <div class="action-buttons">
+                                        <button class="action-btn edit-btn" title="Edit">
+                                            <img src="assets/icons/Edit.svg" alt="Edit">
+                                        </button>
+                                        <button class="action-btn delete-btn" title="Delete">
+                                            <img src="assets/icons/Delete.svg" alt="Delete">
+                                        </button>
+                                        <a href="applicant-report.html" class="action-btn view-btn">View</a>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+
+        <script>
+            // Tab switching functionality
+            document.addEventListener('DOMContentLoaded', function() {
+                const tabs = document.querySelectorAll('.report-tab');
+                const sectionTitle = document.getElementById('section-title');
+                
+                // Tab titles mapping
+                const tabTitles = {
+                    'state': 'State Reports',
+                    'zone': 'Zone Reports',
+                    'district': 'District Reports',
+                    'branch': 'Branch Reports'
+                };
+                
+                const dataTable = document.querySelector('.data-table');
+                
+                tabs.forEach(tab => {
+                    tab.addEventListener('click', function() {
+                        // Remove active class from all tabs
+                        tabs.forEach(t => t.classList.remove('active'));
+                        
+                        // Add active class to clicked tab
+                        this.classList.add('active');
+                        
+                        // Get the tab type from data attribute
+                        const tabType = this.getAttribute('data-tab');
+                        
+                        // Update section title
+                        if (sectionTitle && tabTitles[tabType]) {
+                            sectionTitle.textContent = tabTitles[tabType];
+                        }
+                        
+                        // Update table columns based on tab type
+                        if (dataTable) {
+                            // Remove all report type classes
+                            dataTable.classList.remove('state-report', 'zone-report', 'district-report', 'branch-report');
+                            
+                            // Add the appropriate class
+                            dataTable.classList.add(tabType + '-report');
+                        }
+                    });
+                });
+                
+                // Initialize table with district-report class (default)
+                if (dataTable) {
+                    dataTable.classList.add('district-report');
+                }
+
+                // Table sorting functionality
+                const sortIcons = document.querySelectorAll('.sort-icon');
+                const table = document.querySelector('.data-table');
+                if (table) {
+                    const tbody = table.querySelector('tbody');
+                    let sortDirection = {}; // Track sort direction for each column
+
+                    sortIcons.forEach((icon) => {
+                        icon.addEventListener('click', function() {
+                            const th = this.closest('th');
+                            if (!th) return;
+                            
+                            const thead = th.closest('thead');
+                            const columnIndex = Array.from(thead.querySelectorAll('th')).indexOf(th);
+                            const rows = Array.from(tbody.querySelectorAll('tr'));
+                            
+                            // Toggle sort direction
+                            if (!sortDirection[columnIndex] || sortDirection[columnIndex] === 'desc') {
+                                sortDirection[columnIndex] = 'asc';
+                            } else {
+                                sortDirection[columnIndex] = 'desc';
+                            }
+
+                            // Sort rows
+                            rows.sort((a, b) => {
+                                const aText = a.children[columnIndex].textContent.trim();
+                                const bText = b.children[columnIndex].textContent.trim();
+                                
+                                // Try to parse as numbers
+                                const aNum = parseFloat(aText.replace(/,/g, ''));
+                                const bNum = parseFloat(bText.replace(/,/g, ''));
+                                
+                                if (!isNaN(aNum) && !isNaN(bNum)) {
+                                    return sortDirection[columnIndex] === 'asc' ? aNum - bNum : bNum - aNum;
+                                }
+                                
+                                // String comparison
+                                if (sortDirection[columnIndex] === 'asc') {
+                                    return aText.localeCompare(bText);
+                                } else {
+                                    return bText.localeCompare(aText);
+                                }
+                            });
+
+                            // Remove all rows
+                            rows.forEach(row => row.remove());
+                            
+                            // Add sorted rows back
+                            rows.forEach(row => tbody.appendChild(row));
+                        });
+                    });
+                }
+            });
+        </script>
+    </body>
+</html>
+
